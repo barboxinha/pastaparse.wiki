@@ -22,3 +22,19 @@ $ npm run generate-docs
 ```
 
 ## Testing
+
+To run individual tests of any of the methods provided, simply run the following:
+
+```shell
+$ node src/tests/%TEST_NAME%.js
+```
+
+>NOTE: Please add your own tests under the same folder if you would like to contribute your own methods.
+
+To batch run all tests, run the following:
+
+```shell
+$ npm run test-all
+```
+
+**Ugh, you're the best!**
