@@ -6,4 +6,4 @@ Welcome my friend! Pasta and carbs just make the world a better place and so can
 
 - [Contribute](https://github.com/barboxinha/pastaparse/wiki/Contribute)
 - [Roadmap](https://github.com/barboxinha/pastaparse/wiki/Roadmap)
-- [Changelog]()
+- [Changelog](https://github.com/barboxinha/pastaparse/wiki/Changelog)
